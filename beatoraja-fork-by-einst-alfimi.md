@@ -18,7 +18,7 @@ PatternModifierをforEachで回してmodifyしてるところで↑で作った�
 
 - StringPropertyFactory
 
-Skinからのアクセサ,`randomlane1p``randomlane2p`を用意してBMSPlayerのrandomlaneを拝借.
+Skinからのアクセサ,`randomlane1p` `randomlane2p`を用意してBMSPlayerのrandomlaneを拝借.
 
 
 ### OpenなIRの開発
